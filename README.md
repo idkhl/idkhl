@@ -1,8 +1,6 @@
-# Hi, I'm Inès Dakhlaoui 👋
+# Inès Dakhlaoui
 
 **Full-Stack Engineer** · **42 Paris**
-
-I build reliable, end-to-end software — from full-stack web & mobile applications and AI-powered tools to low-level C/C++ systems, Rust backends, and Kubernetes/Docker infrastructure.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Inès%20Dakhlaoui-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inesdakhlaoui)
 
