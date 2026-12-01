@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="66" viewBox="0 0 840 66" fill="none">
-  <rect x="0.5" y="0.5" width="839" height="65" rx="16" fill="#F6F8FA" stroke="#DCE2EA" />
+  <rect x="0.5" y="0.5" width="839" height="65" rx="0" fill="#F6F8FA" stroke="#DCE2EA" />
   <text x="32" y="38" font-family="Georgia, 'Times New Roman', Times, serif" font-size="15.5" font-style="italic" fill="#556070">Also exploring Docker, UNIX shells, concurrency &amp; algorithms — scroll down to browse all repositories.</text>
-  <rect x="698" y="18" width="114" height="30" rx="15" fill="#E3EBF5" />
+  <rect x="698" y="18" width="114" height="30" rx="0" fill="#E3EBF5" />
   <text x="755" y="37" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4C6B94">LinkedIn ↗</text>
 </svg>
