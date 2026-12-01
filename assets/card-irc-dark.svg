@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="412" height="188" viewBox="0 0 412 188" fill="none">
-  <rect x="0.5" y="0.5" width="411" height="187" rx="18" fill="#1B1816" stroke="#36302B" />
+  <rect x="0.5" y="0.5" width="411" height="187" rx="18" fill="#14181F" stroke="#2C3442" />
 
   <!-- Category pill + top-right arrow -->
-  <rect x="26" y="22" width="142" height="22" rx="11" fill="#34241F" />
-  <text x="97.0" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9" fill="#E07A5F">05 · NETWORKING</text>
+  <rect x="26" y="22" width="142" height="22" rx="11" fill="#1F2B3B" />
+  <text x="97.0" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9" fill="#7BA3D4">05 · NETWORKING</text>
 
-  <circle cx="374" cy="33" r="14" fill="#24201D" stroke="#2E2924" />
-  <text x="374" y="37.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">↗</text>
+  <circle cx="374" cy="33" r="14" fill="#1C222B" stroke="#252C38" />
+  <text x="374" y="37.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9EA9BA">↗</text>
 
   <!-- Serif Title -->
-  <text x="26" y="80" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="400" letter-spacing="-0.3" fill="#F4EEE6">ft_irc</text>
+  <text x="26" y="80" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="400" letter-spacing="-0.3" fill="#EEF2F7">ft_irc</text>
 
   <!-- Two-line editorial description -->
-  <text x="26" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">Multi-client IRC server engineered in C++98 with</text>
-  <text x="26" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">non-blocking sockets, poll(), and channel modes.</text>
+  <text x="26" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9EA9BA">Multi-client IRC server engineered in C++98 with</text>
+  <text x="26" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9EA9BA">non-blocking sockets, poll(), and channel modes.</text>
 
   <!-- Tech pills -->
-  <rect x="26" y="140" width="56" height="24" rx="12" fill="#2A2521" /><text x="54.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">C++98</text>
-  <rect x="90" y="140" width="62" height="24" rx="12" fill="#2A2521" /><text x="121.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">TCP/IP</text>
-  <rect x="160" y="140" width="69" height="24" rx="12" fill="#2A2521" /><text x="194.5" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">Sockets</text>
-  <rect x="237" y="140" width="62" height="24" rx="12" fill="#2A2521" /><text x="268.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">poll()</text>
+  <rect x="26" y="140" width="56" height="24" rx="12" fill="#222934" /><text x="54.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E3">C++98</text>
+  <rect x="90" y="140" width="62" height="24" rx="12" fill="#222934" /><text x="121.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E3">TCP/IP</text>
+  <rect x="160" y="140" width="69" height="24" rx="12" fill="#222934" /><text x="194.5" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E3">Sockets</text>
+  <rect x="237" y="140" width="62" height="24" rx="12" fill="#222934" /><text x="268.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E3">poll()</text>
 </svg>
