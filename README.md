@@ -21,9 +21,9 @@
 
 ## Tech Stack
 
-- **Languages:** TypeScript, JavaScript, Python, Rust, C, C++, SQL, Shell
+- **Languages:** TypeScript, JavaScript, Python, C, C++, SQL, Shell
 - **Frontend & Mobile:** React, React Native (Expo), Vite, Tailwind CSS, HTML/CSS
-- **Backend & APIs:** Node.js, Express, Axum (Rust), REST, OpenAPI/Swagger, JWT, OAuth2
+- **Backend & APIs:** Node.js, Express, REST, OpenAPI/Swagger, JWT, OAuth2
 - **Databases:** PostgreSQL, SQLite, MongoDB, MariaDB
 - **DevOps & Infrastructure:** Docker, Docker Compose, Kubernetes (K3s), ArgoCD, Vagrant, Nginx, Linux, Git
 
