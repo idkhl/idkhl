@@ -11,8 +11,4 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Technical Stack" src="./assets/stack-light.svg" width="100%"></picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/inesdakhlaoui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img alt="Connect on LinkedIn" src="./assets/footer-light.svg" width="100%"></picture></a>
-</p>
-
 </div>
