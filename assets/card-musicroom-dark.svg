@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="188" viewBox="0 0 412 188" fill="none">
+  <rect x="0.5" y="0.5" width="411" height="187" rx="18" fill="#1B1816" stroke="#36302B" />
+
+  <!-- Category pill + top-right arrow -->
+  <rect x="26" y="22" width="210" height="22" rx="11" fill="#222E27" />
+  <text x="131.0" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9" fill="#84A98C">02 · MOBILE &amp; FULL-STACK</text>
+
+  <circle cx="374" cy="33" r="14" fill="#24201D" stroke="#2E2924" />
+  <text x="374" y="37.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">↗</text>
+
+  <!-- Serif Title -->
+  <text x="26" y="80" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="400" letter-spacing="-0.3" fill="#F4EEE6">Music Room</text>
+
+  <!-- Two-line editorial description -->
+  <text x="26" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">Collaborative listening &amp; remote-control mobile app</text>
+  <text x="26" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B0A59A">built with Expo React Native, REST API &amp; Docker.</text>
+
+  <!-- Tech pills -->
+  <rect x="26" y="140" width="90" height="24" rx="12" fill="#2A2521" /><text x="71.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">TypeScript</text>
+  <rect x="124" y="140" width="103" height="24" rx="12" fill="#2A2521" /><text x="175.5" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">React Native</text>
+  <rect x="235" y="140" width="49" height="24" rx="12" fill="#2A2521" /><text x="259.5" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">Expo</text>
+  <rect x="292" y="140" width="62" height="24" rx="12" fill="#2A2521" /><text x="323.0" y="155.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D9CFC3">Docker</text>
+</svg>

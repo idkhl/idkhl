@@ -1,38 +1,19 @@
-# Inès Dakhlaoui
+<div align="center">
 
-**Full-Stack Engineer** · **42 Paris**
+<p align="center">
+  <a href="https://www.linkedin.com/in/inesdakhlaoui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img alt="Inès Dakhlaoui — Full-Stack Engineer" src="./assets/hero-light.svg" width="100%"></picture></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Inès%20Dakhlaoui-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inesdakhlaoui)
+<p align="center"><a href="https://github.com/idkhl/PaceBuddy"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pacebuddy-dark.svg"><img alt="PaceBuddy" src="./assets/card-pacebuddy-light.svg" width="48.8%"></picture></a>&nbsp;<a href="https://github.com/idkhl/music-room"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-musicroom-dark.svg"><img alt="Music Room" src="./assets/card-musicroom-light.svg" width="48.8%"></picture></a></p>
+<p align="center"><a href="https://github.com/idkhl/ft_linear_regression"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linear-dark.svg"><img alt="ft_linear_regression" src="./assets/card-linear-light.svg" width="48.8%"></picture></a>&nbsp;<a href="https://github.com/idkhl/inception-of-things"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-iot-dark.svg"><img alt="Inception-of-Things" src="./assets/card-iot-light.svg" width="48.8%"></picture></a></p>
+<p align="center"><a href="https://github.com/idkhl/ft_irc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-irc-dark.svg"><img alt="ft_irc" src="./assets/card-irc-light.svg" width="48.8%"></picture></a>&nbsp;<a href="https://github.com/idkhl/Cub3d"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cub3d-dark.svg"><img alt="Cub3d" src="./assets/card-cub3d-light.svg" width="48.8%"></picture></a></p>
 
----
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Technical Stack" src="./assets/stack-light.svg" width="100%"></picture>
+</p>
 
-## Featured Projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/inesdakhlaoui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img alt="Connect on LinkedIn" src="./assets/footer-light.svg" width="100%"></picture></a>
+</p>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**PaceBuddy**](https://github.com/idkhl/PaceBuddy) | AI-powered running coach that connects to Strava to generate personalized training plans using Gemini AI. | `TypeScript` `React` `Express` `Tailwind CSS` `Gemini AI` |
-| [**music-room**](https://github.com/idkhl/music-room) | Collaborative music & remote-control mobile app built with an Expo React Native client and a Rust/Axum REST API. | `Rust` `Axum` `TypeScript` `React Native` `SQLite` `Docker` |
-| [**ft_linear_regression**](https://github.com/idkhl/ft_linear_regression) | Univariate linear regression and gradient descent implemented from scratch with live convergence animation. | `Python` `Matplotlib` `Machine Learning` |
-| [**inception-of-things**](https://github.com/idkhl/inception-of-things) | Automated Kubernetes (K3s) clusters, Vagrant VMs, and GitOps continuous deployment with ArgoCD. | `Kubernetes` `K3s` `ArgoCD` `Vagrant` `Shell` |
-| [**ft_irc**](https://github.com/idkhl/ft_irc) | Multi-client IRC server implemented from scratch using non-blocking sockets and `poll()`. | `C++98` `TCP/IP` `Networking` |
-| [**Cub3d**](https://github.com/idkhl/Cub3d) | Wolfenstein 3D-inspired real-time raycasting graphics engine built from scratch. | `C` `Raycasting` `MiniLibX` |
-
----
-
-## Tech Stack
-
-- **Languages:** TypeScript, JavaScript, Python, C, C++, SQL, Shell
-- **Frontend & Mobile:** React, React Native (Expo), Vite, Tailwind CSS, HTML/CSS
-- **Backend & APIs:** Node.js, Express, REST, OpenAPI/Swagger, JWT, OAuth2
-- **Databases:** PostgreSQL, SQLite, MongoDB, MariaDB
-- **DevOps & Infrastructure:** Docker, Docker Compose, Kubernetes (K3s), ArgoCD, Vagrant, Nginx, Linux, Git
-
----
-
-## Also on this profile
-
-- [**inception**](https://github.com/idkhl/inception) — Containerized multi-service infrastructure with Docker Compose, Nginx, WordPress & MariaDB
-- [**Minishell**](https://github.com/idkhl/Minishell) — Custom POSIX-like UNIX shell written in C
-- [**Philosophers**](https://github.com/idkhl/Philosophers) — Concurrent dining philosophers simulation using threads & mutexes in C
-- [**CPP**](https://github.com/idkhl/CPP) — C++98 Object-Oriented Programming & STL modules (CPP00–CPP09)
-- [**Push-swap**](https://github.com/idkhl/Push-swap) · [**Pipex**](https://github.com/idkhl/Pipex) · [**so_long**](https://github.com/idkhl/so_long) · [**ft_printf**](https://github.com/idkhl/ft_printf) · [**Libft**](https://github.com/idkhl/Libft) — Foundational 42 systems & algorithms projects
+</div>
